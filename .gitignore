@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# OS files
+.DS_Store
+
+# Node / cache (future proof)
+node_modules/
+
+# Python
+__pycache__/
+
+# lambda zip
+*.zip
